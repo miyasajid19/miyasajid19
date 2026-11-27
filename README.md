@@ -1,101 +1,112 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:102a43,50:0e7490,100:14b8a6&height=220&section=header&text=Sajid%20Miya&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%7C%20Agentic%20Systems%20%7C%20Applied%20Research&descAlignY=60&fontAlign=50" alt="Sajid Miya — AI Engineer" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://sajidmiya.com.np"><img src="https://img.shields.io/badge/Portfolio-Visit-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:miyasajid19@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/sajidmiya/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/miyasajid19"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:102a43,55:0e7490,100:14b8a6&height=220&section=header&text=Sajid%20Miya&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%7C%20Agentic%20Systems%20%7C%20Applied%20Research&descAlignY=60&fontAlign=50" alt="Sajid Miya — AI Engineer" width="100%" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&pause=1200&center=true&vCenter=true&width=850&lines=I+build+AI+systems+that+work+beyond+the+demo.;Agentic+workflows+%7C+RAG+%7C+LLM+evaluation;Reliable+backends+%7C+MCP+integrations+%7C+Local-first+AI;Research+in+speech+and+pronunciation+assessment" alt="Animated introduction" />
-</p>
+<a href="https://sajidmiya.com.np"><img src="https://img.shields.io/badge/Portfolio-sajidmiya.com.np-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:miyasajid19@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/sajidmiya/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/miyasajid19"><img src="https://img.shields.io/badge/GitHub-miyasajid19-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
+<br />
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&pause=1300&center=true&vCenter=true&width=850&lines=I+build+AI+systems+that+work+beyond+the+demo.;Agentic+workflows+%7C+RAG+%7C+LLM+evaluation;Reliable+backends+%7C+MCP+integrations+%7C+Local-first+AI;Researching+speech+and+pronunciation+assessment" alt="Animated introduction" />
+
+</div>
 
 ---
 
 ## About
 
-I'm an **AI / LLM Engineer** focused on building practical, production-minded AI systems. My work spans agent orchestration, retrieval-augmented generation, backend architecture, evaluation, and privacy-conscious local AI.
+I'm an **AI / LLM Engineer** interested in turning modern AI research into dependable products. I design and build agentic applications, retrieval systems, evaluation pipelines, and the backend infrastructure that connects them.
 
 - 🎓 **B.E. Computer Science**, Thapar Institute of Engineering & Technology (2023–2027)
-- 🧠 **Core interests:** agentic systems, advanced RAG, tool-using agents, LLM evaluation, and multimodal AI
-- 🔬 **Research:** HiPPA, a hierarchical pronunciation-assessment approach evaluated on SpeechOcean762
-- 🛠️ **Engineering:** Python, FastAPI, LangGraph, PostgreSQL, vector search, and FastMCP
-- 🌍 **Open to:** AI / LLM Engineer opportunities in India, Nepal, and remote teams
+- 🧠 **Focus:** agentic systems, advanced RAG, LLM evaluation, tool use, and multimodal AI
+- 🔬 **Research:** HiPPA — hierarchical, multi-granularity pronunciation assessment using speech representations
+- 🛠️ **Engineering:** Python, FastAPI, LangGraph, PostgreSQL, vector databases, and FastMCP
+- 🌍 **Open to:** AI / LLM engineering opportunities in India, Nepal, and remote teams
 
-## What I work on
+> I build agentic systems that survive contact with production.
 
-| Focus | Engineering interests |
+## Engineering focus
+
+| Area | What I work on |
 |---|---|
-| **Agentic systems** | Stateful workflows, multi-agent orchestration, tool calling, MCP |
-| **Retrieval & knowledge** | Hybrid search, RAG, reranking, GraphRAG, retrieval evaluation |
-| **LLM quality** | Groundedness, faithfulness, relevance, DeepEval, Ragas |
-| **AI product engineering** | FastAPI services, multi-tenant systems, integrations, deployment |
-| **Local-first AI** | Private inference, on-device workflows, user-controlled data |
+| **Agentic systems** | Stateful workflows, multi-agent orchestration, tool calling, human-in-the-loop execution, MCP |
+| **Retrieval & knowledge** | RAG, hybrid search, BM25, vector retrieval, reranking, retrieval evaluation |
+| **LLM quality** | Groundedness, faithfulness, answer relevance, regression testing, DeepEval, Ragas |
+| **AI product engineering** | FastAPI services, authentication, multi-tenant systems, integrations, deployment |
+| **Local-first AI** | Local inference, privacy-conscious workflows, user-controlled data, Ollama |
 
-## Selected projects
+## Selected work
 
-A selection of AI products, infrastructure, and developer tools I've built.
+A selection of AI products, research, and developer infrastructure built end-to-end.
 
-### SaviraCortex — Evidence-aware AI workspace
-A full-stack AI platform combining conversational AI, document intelligence, and image generation. Its retrieval pipeline brings together dense vector search, BM25, result fusion, and reranking to provide relevant supporting context for generation.
+### 1. [SaviraCortex](https://github.com/miyasajid19/SaviraCortex-v0.1-Backend) — Evidence-aware AI workspace
 
-**Highlights**
-- Document ingestion and retrieval workflows with provenance-aware evidence
-- Hybrid retrieval using Qdrant, embeddings, and BM25
-- LangGraph-based orchestration and model-provider routing
-- Dedicated API gateway, authentication, and organization workflows
+A full-stack AI workspace for conversational assistance and document intelligence, built around retrieval and evidence-grounded generation.
 
-**Stack:** Python · FastAPI · Next.js · LangGraph · Qdrant · PostgreSQL · Firebase
+- Document ingestion and retrieval pipelines
+- Hybrid retrieval combining dense vectors and BM25, followed by reranking
+- LangGraph orchestration and model-provider routing
+- API gateway, authentication, and organization-oriented workflows
 
-[Backend](https://github.com/miyasajid19/SaviraCortex-v0.1-Backend) · [Frontend](https://github.com/miyasajid19/SaviraCortex-v0.1-Frontend)
+**Stack:** Python · FastAPI · LangGraph · Qdrant · PostgreSQL · Next.js
 
-### SaviraNexus — Human-in-the-loop agent orchestration
-An agent operations platform designed to connect autonomous workers with human operators through task coordination, messaging, and isolated development environments.
+[Backend](https://github.com/miyasajid19/SaviraCortex-v0.1-Backend) · [Frontend](https://github.com/miyasajid19/SaviraCortex-Frontend) · [Portfolio](https://sajidmiya.com.np)
 
-**Highlights**
-- Human-in-the-loop task workflows and operator-assistance tickets
+### 2. [SaviraNexus](https://github.com/miyasajid19/SaviraNexus) — Human-in-the-loop agent orchestration
+
+An agent operations platform for coordinating autonomous workers and human operators across tasks, messages, and isolated development environments.
+
+- Task coordination, operator-assistance workflows, and status updates
 - Isolated development sandboxes and MCP-based tooling
-- Redis-backed messaging, task updates, and file exchange
-- Web and mobile interfaces for monitoring agent work
+- Redis-backed messaging and file exchange
+- Interfaces for monitoring and managing agent work
 
-**Stack:** Python · FastAPI · Redis · MCP · Daytona · Next.js
+**Stack:** Python · FastAPI · Redis · FastMCP · Daytona · Web applications
 
-### SaviraNous — Conversational AI tutor
-A conversational learning application with document and web retrieval, persistent conversations, and layered memory.
+### 3. [SaviraNous](https://github.com/miyasajid19/SaviraNous) — Conversational AI tutor
 
-**Highlights**
+A conversational learning application with document and web retrieval, persistent threads, and layered memory.
+
 - PDF and web RAG with vector retrieval and cross-encoder reranking
-- Persistent threads, checkpoint restoration, and conversation management
-- Evaluated 38 curated cases: **0.990 answer relevancy**, **0.978 faithfulness**, and **0.925 contextual recall**
-- Secure multi-user workflows and an administration interface
+- Persistent conversations, checkpoint restoration, and memory workflows
+- Evaluation across 38 curated cases: **0.990 answer relevancy**, **0.978 faithfulness**, and **0.925 contextual recall**
+- Multi-user workflows and administration interface
 
-**Stack:** Python · FastAPI · PostgreSQL · Electron · FAISS · ChromaDB · DeepEval
+**Stack:** Python · FastAPI · PostgreSQL · FAISS · ChromaDB · DeepEval
 
-[Application](https://synapselearn.sajidmiya.com.np) · [Backend](https://github.com/miyasajid19/SaviraNous) · [Frontend](https://github.com/miyasajid19/SaviraNous-frontend)
+[Backend](https://github.com/miyasajid19/SaviraNous) · [Frontend](https://github.com/miyasajid19/SaviraNous-frontend) · [Application](https://synapselearn.sajidmiya.com.np)
 
-### NexHire — AI-native hiring platform
+### 4. NexHire — AI-native hiring platform
+
 An end-to-end recruitment product supporting candidate screening, matching, interview coordination, and hiring workflows.
 
-**Highlights:** LLM-assisted resume screening · candidate matching · scheduling · email workflows · billing and multi-tenant data isolation
+- LLM-assisted resume screening and candidate matching
+- Interview scheduling and email workflows
+- Billing and multi-tenant data isolation
 
 **Stack:** React · FastAPI · PostgreSQL · Redis · Docker · Stripe
 
-[Product case study](https://sajidmiya.com.np/work/nexhire) · [Live application](https://nexhire.sajidmiya.com.np)
+[Case study](https://sajidmiya.com.np/work/nexhire) · [Live application](https://nexhire.sajidmiya.com.np)
 
-### commit2connect-mcp — Developer workflow MCP
-A FastMCP integration connecting developer workflows with GitHub and LinkedIn capabilities through a unified tool interface.
+### 5. [commit2connect-mcp](https://github.com/miyasajid19/commit2connect-mcp) — Developer workflow MCP
 
-**Highlights:** repository operations · pull-request workflows · publishing workflows · long-running tasks · media uploads
+A Model Context Protocol integration connecting developer workflows with GitHub and LinkedIn capabilities.
 
-**Stack:** Python · FastMCP · OAuth 2.0 · GitHub REST API · LinkedIn API
+- Repository and pull-request workflows
+- Publishing workflows and long-running tasks
+- Media and content operations through a unified tool interface
 
-### Portfolio Agent — Local-first assistant
-A privacy-focused multimodal assistant built around local inference and user-controlled workflows.
+**Stack:** Python · FastMCP · OAuth 2.0 · GitHub API · LinkedIn API
 
-**Highlights:** Ollama inference · streaming chat · vision and tool calling · persistent local memory · human approval checkpoints
+### 6. [Portfolio Agent](https://github.com/miyasajid19/Portfolio-Agent) — Local-first assistant
+
+A privacy-focused multimodal assistant designed around local inference and user-controlled workflows.
+
+- Ollama-powered local inference and streaming chat
+- Vision, tool calling, and persistent local memory
+- Human approval checkpoints for controlled execution
 
 **Stack:** Python · FastAPI · LangGraph · Ollama · SQLite
 
@@ -103,54 +114,62 @@ A privacy-focused multimodal assistant built around local inference and user-con
 
 ### HiPPA — Hierarchical Multi-Granularity Pronunciation Assessment
 
-A reference-conditioned pronunciation-assessment pipeline built around WavLM and the SpeechOcean762 benchmark. The approach extends assessment from phoneme-level scoring to word- and sentence-level metrics.
+HiPPA explores pronunciation assessment at phoneme, word, and sentence levels. The approach uses reference-conditioned speech representations and a hierarchical multi-task learning setup, evaluated on the **SpeechOcean762** benchmark.
 
-| Metric | Pearson correlation |
+| Sentence-level metric | Pearson correlation |
 |---|---:|
-| Sentence fluency | **0.754** |
-| Sentence prosody | **0.737** |
-| Sentence total | **0.697** |
+| Fluency | **0.754** |
+| Prosody | **0.737** |
+| Total score | **0.697** |
 
-**Methodology:** hierarchical multi-task transformer · cross-attention · CTC-derived confidence features · score calibration
+**Methodology:** WavLM · hierarchical multi-task learning · cross-attention · CTC-derived confidence features · score calibration
 
 [Read the HiPPA paper (PDF)](https://ik.imagekit.io/miyasajid19/HiPPA.pdf)
 
 ## Technical toolkit
 
-<p>
-  <strong>Languages</strong><br />
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,ts,sql" alt="Python, C++, C, JavaScript, TypeScript, SQL" />
-</p>
-<p>
-  <strong>AI, ML & orchestration</strong><br />
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" alt="PyTorch, TensorFlow, scikit-learn" /><br />
-  LangChain · LangGraph · Deep Agents · Ollama · FastMCP · Tool Calling · Prompt Engineering
-</p>
-<p>
-  <strong>Backend, data & infrastructure</strong><br />
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,redis,mongodb,docker,aws,git,linux" alt="FastAPI, Flask, PostgreSQL, Redis, MongoDB, Docker, AWS, Git, Linux" /><br />
-  Qdrant · FAISS · ChromaDB · REST APIs · Ragas · DeepEval
-</p>
-<p>
-  <strong>Frontend</strong><br />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" alt="React, Next.js, Tailwind CSS, HTML, CSS" />
-</p>
+**Languages**
 
-## GitHub activity
+![Languages](https://skillicons.dev/icons?i=python,cpp,c,js,ts,sql)
 
-<p align="center">
+**AI, ML & orchestration**
+
+![AI and ML](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)
+<br />
+LangChain · LangGraph · Deep Agents · Ollama · FastMCP · Tool Calling · Prompt Engineering
+
+**Backend, data & infrastructure**
+
+![Backend tools](https://skillicons.dev/icons?i=fastapi,flask,postgres,redis,mongodb,docker,aws,git,linux)
+<br />
+Qdrant · FAISS · ChromaDB · REST APIs · Ragas · DeepEval
+
+**Frontend**
+
+![Frontend tools](https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css)
+
+## GitHub
+
+<div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=miyasajid19&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=miyasajid19&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-</p>
-<p align="center">
+  <br />
   <img src="https://streak-stats.demolab.com?user=miyasajid19&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
-</p>
+</div>
 
-## Connect
+## Let's connect
+
+I'm always interested in thoughtful conversations about applied AI, agent architecture, retrieval systems, evaluation, and speech technology.
 
 - 🌐 **Portfolio:** [sajidmiya.com.np](https://sajidmiya.com.np)
 - 💼 **LinkedIn:** [linkedin.com/in/sajidmiya](https://www.linkedin.com/in/sajidmiya/)
 - ✉️ **Email:** [miyasajid19@gmail.com](mailto:miyasajid19@gmail.com)
+- 🧑‍💻 **GitHub:** [@miyasajid19](https://github.com/miyasajid19)
 
-<p align="center"><em>Curious by default. Building, measuring, and improving—one system at a time.</em></p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:102a43,50:0e7490,100:14b8a6&height=100&section=footer" alt="" /></p>
+<div align="center">
+
+*Curious by default. Building, measuring, and improving — one system at a time.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:102a43,55:0e7490,100:14b8a6&height=100&section=footer" alt="" width="100%" />
+
+</div>

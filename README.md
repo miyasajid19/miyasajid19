@@ -135,19 +135,18 @@ HiPPA explores pronunciation assessment at phoneme, word, and sentence levels. T
 **AI, ML & orchestration**
 
 ![AI and ML](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)
-<br />
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)  ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)  ![Deep%20Agents](https://img.shields.io/badge/Deep%20Agents-245B8F?style=for-the-badge&logo=langchain&logoColor=white)  ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)  ![FastMCP](https://img.shields.io/badge/FastMCP-3776AB?style=for-the-badge&logo=python&logoColor=white)  ![Tool%20Calling](https://img.shields.io/badge/Tool%20Calling-412991?style=for-the-badge&logo=openai&logoColor=white)  ![Prompt%20Engineering](https://img.shields.io/badge/Prompt%20Engineering-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+![LangChain](https://img.shields.io/badge/LangChain--1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)  ![LangGraph](https://img.shields.io/badge/LangGraph--1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)  ![Deep Agents](https://img.shields.io/badge/Deep_Agents--245B8F?style=for-the-badge&logo=langchain&logoColor=white)  ![Ollama](https://img.shields.io/badge/Ollama--000000?style=for-the-badge&logo=ollama&logoColor=white)  ![FastMCP](https://img.shields.io/badge/FastMCP--3776AB?style=for-the-badge&logo=python&logoColor=white)  ![Tool Calling](https://img.shields.io/badge/Tool_Calling--412991?style=for-the-badge&logo=openai&logoColor=white)  ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering--412991?style=for-the-badge&logo=openai&logoColor=white)
 
 **Backend, data & infrastructure**
 
 ![Backend tools](https://skillicons.dev/icons?i=fastapi,flask,postgres,redis,mongodb,docker,aws,git,linux)
-<br />
-Qdrant · FAISS · ChromaDB · REST APIs · Ragas · DeepEval
+
+![Qdrant](https://img.shields.io/badge/Qdrant--DC244C?style=for-the-badge&logo=qdrant&logoColor=white)  ![FAISS](https://img.shields.io/badge/FAISS--00599C?style=for-the-badge&logo=python&logoColor=white)  ![ChromaDB](https://img.shields.io/badge/ChromaDB--F05A28?style=for-the-badge&logo=chroma&logoColor=white)  ![REST APIs](https://img.shields.io/badge/REST_APIs--009688?style=for-the-badge&logo=fastapi&logoColor=white)  ![Ragas](https://img.shields.io/badge/Ragas--3776AB?style=for-the-badge&logo=python&logoColor=white)  ![DeepEval](https://img.shields.io/badge/DeepEval--3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 **Frontend**
 
 ![Frontend tools](https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css)
-
 ## GitHub
 
 <div align="center">

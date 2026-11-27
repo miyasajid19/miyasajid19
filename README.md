@@ -136,7 +136,7 @@ HiPPA explores pronunciation assessment at phoneme, word, and sentence levels. T
 
 ![AI and ML](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)
 <br />
-LangChain · LangGraph · Deep Agents · Ollama · FastMCP · Tool Calling · Prompt Engineering
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)  ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)  ![Deep%20Agents](https://img.shields.io/badge/Deep%20Agents-245B8F?style=for-the-badge&logo=langchain&logoColor=white)  ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)  ![FastMCP](https://img.shields.io/badge/FastMCP-3776AB?style=for-the-badge&logo=python&logoColor=white)  ![Tool%20Calling](https://img.shields.io/badge/Tool%20Calling-412991?style=for-the-badge&logo=openai&logoColor=white)  ![Prompt%20Engineering](https://img.shields.io/badge/Prompt%20Engineering-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 **Backend, data & infrastructure**
 
